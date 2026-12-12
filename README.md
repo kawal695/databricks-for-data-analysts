@@ -8,9 +8,9 @@ Practical work from the Databricks for Data Analysts course, focusing on data tr
 
 ### Product Distribution Overview
 
-![Product Category 1](images/Product Category 1.png)
-![Product Category 2](images/Product Category 2.png)
+![Product_Category_1.png](images/Product_Category_1.png)
 
+![Product_Category_2.png](images/Product_Category_2.png)
 
 
 
